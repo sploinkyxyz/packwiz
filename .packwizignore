@@ -1,0 +1,4 @@
+.DS_Store
+mods/*.jar
+mods/*.jar.disabled
+CNAME
