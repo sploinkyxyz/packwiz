@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"farmersdelight:cabbage_rolls"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:cherry_trapdoor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:ominous_trial_key"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

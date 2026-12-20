@@ -1,0 +1,13 @@
+name = "Reconnectible Chains"
+filename = "connectiblechains-2.7.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/UAITuNsU/connectiblechains-2.7.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "c4b85a38689a737afa655372b5328648b0c64a25ae45f2ca3c4424157b600f9ebc8070696cfc17812920b8f5222d3ee72c4015bb30415cbb63f89ed00cc26bac"
+
+[update]
+[update.modrinth]
+mod-id = "5pzBXDS3"
+version = "UAITuNsU"

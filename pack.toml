@@ -1,0 +1,12 @@
+name = "owiecrafthurts"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b41e97dce4a5742193dff689cbbdc3d8842adf1ff294f73c615c6ae077eb8572"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

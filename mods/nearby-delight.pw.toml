@@ -1,0 +1,13 @@
+name = "Nearby Delight"
+filename = "nearbydelight-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Slu3aax4/versions/3N1WOB8N/nearbydelight-1.7.0.jar"
+hash-format = "sha512"
+hash = "7463ba01d16466ccef418d8a475a8c32e80c3b3eba34ab77e875d02fac9e4bdff802d64f024ebcefc1367bfd39333181e871463e912113f36857169d02c8fcbc"
+
+[update]
+[update.modrinth]
+mod-id = "Slu3aax4"
+version = "3N1WOB8N"

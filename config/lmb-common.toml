@@ -1,0 +1,17 @@
+[ladder_config]
+	#Toggle ladder collapse physics (true/false - true by default)
+	enableCollapse = true
+	#Toggle the function placing multiple ladders
+	canPlaceMultipleLadders = true
+	#Number of consecutive supported ladders allowed to place in one single place (1-400 / Default set to 128)
+	# Default: 128
+	# Range: 1 ~ 400
+	totalLaddersPerPlace = 128
+	#Speed of climbing ladders (original value : 0.2)
+	# Default: 0.4
+	# Range: 0.2 ~ 0.5
+	ladderClimbSpeed = 0.4
+	#Should ladders drop items when collapsing (true/false) - true by default
+	dropOnCollapse = true
+	#Should place floating ladders when placing upwards (true/false) - false by default
+	shouldPlaceFloatingLadderUpwards = false

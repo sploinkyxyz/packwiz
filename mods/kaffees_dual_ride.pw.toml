@@ -1,0 +1,13 @@
+name = "Kaffee's Dual Ride"
+filename = "Kaffee's_Dual_Ride-neoforge-mc1.20.6-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dv1QW2PN/versions/SmBGoSyl/Kaffee%27s_Dual_Ride-neoforge-mc1.20.6-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "91e5bf39ca2321154b11f181e8f79e2de63a01d3f13d7c605005a1b674b72b536ef5401d718f8d9cfd81bc72d4dfb2db37a61a2bb2ff10481878efb3914e75d1"
+
+[update]
+[update.modrinth]
+mod-id = "dv1QW2PN"
+version = "SmBGoSyl"

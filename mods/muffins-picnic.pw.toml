@@ -1,0 +1,13 @@
+name = "Muffin's Picnic"
+filename = "muffins_picnic-1.21-neoforge-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GBVjc6sv/versions/UO5w7ry8/muffins_picnic-1.21-neoforge-1.0.1.jar"
+hash-format = "sha512"
+hash = "5a69914e70eac8e3691327e3fbd23d802799abba427376abc54cb4879d0d6fa69faef88331334555a2ba9d0b624d6546869df9016ccf57e1a654f200c3d00962"
+
+[update]
+[update.modrinth]
+mod-id = "GBVjc6sv"
+version = "UO5w7ry8"

@@ -1,0 +1,15 @@
+#Whether to log the dirt block on common setup
+logDirtBlock = true
+#A magic number
+# Default: 42
+# Range: > 0
+magicNumber = 42
+#What you want the introduction message to be for the magic number
+magicNumberIntroduction = "The magic number is... "
+#A list of items to log on common setup.
+items = ["minecraft:iron_ingot"]
+#Chance (0.0 to 1.0) that an unopened Nether fortress chest is locked with a golden lock.
+#Each chest is rolled once, the first time its chunk loads. Set to 0 to turn this off.
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+fortressChestLockChance = 0.25

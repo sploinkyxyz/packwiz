@@ -1,0 +1,13 @@
+name = "Lucky's Locksmith"
+filename = "locksmith-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pntvHkib/versions/ghw5rsO3/locksmith-neoforge-1.21.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "02a8d28242df115b4104b05590deeace973f8f30f94a5c42698164b00bf1a17f1a3237e7dd2919c7d3fa85df8f945c2a2834b3366d8f7c8ccf6140424f048ecf"
+
+[update]
+[update.modrinth]
+mod-id = "pntvHkib"
+version = "ghw5rsO3"

@@ -1,0 +1,13 @@
+name = "Even More Instruments!"
+filename = "evenmoreinstruments-neoforge-1.21.1-6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mcs3cqJ1/versions/4RSaTTMd/evenmoreinstruments-neoforge-1.21.1-6.2.jar"
+hash-format = "sha512"
+hash = "549a5ae7072da2260eb16620a6bc0fa10f23f32669bbaeba43240a99113a397b346758f7416970d4c0db9fefc2fcbe59c92fe5bf5055a3a0b0d20b9960eed8be"
+
+[update]
+[update.modrinth]
+mod-id = "Mcs3cqJ1"
+version = "4RSaTTMd"

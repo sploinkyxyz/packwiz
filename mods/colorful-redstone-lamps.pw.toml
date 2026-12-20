@@ -1,0 +1,13 @@
+name = "Colorful Redstone Lamps"
+filename = "colorful_redstone_lamps-1.0.10-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/A70uPga2/versions/wG6fHP4x/colorful_redstone_lamps-1.0.10-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "191a9a887858b03fd70136385359f674bc1ea00c45ee977b5cb56bd47f8a6da7366ef88bc63efe88e5ac525b8425861f4397a9cbbf9967cfa7c76be263d17744"
+
+[update]
+[update.modrinth]
+mod-id = "A70uPga2"
+version = "wG6fHP4x"
