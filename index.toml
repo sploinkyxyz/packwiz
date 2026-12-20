@@ -1444,3 +1444,7 @@ metafile = true
 [[files]]
 file = "resourcepacks/Chat Reporting Helper.zip"
 hash = "5130fce468767ff2a50fc0e7395884efb6969eddbef34272857a9356e7141773"
+
+[[files]]
+file = "servers.dat"
+hash = "9535c6c7803dadd2344edf4dacdff58586121f75d24febbb2055ec2e4e5d37ce"
