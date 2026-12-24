@@ -1,6 +1,7 @@
 name = "MatLib"
 filename = "matlib-1.0.2+1.21-neoforge.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/gnefBeV1/versions/G9QXkNzx/matlib-1.0.2%2B1.21-neoforge.jar"

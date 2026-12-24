@@ -1,0 +1,13 @@
+name = "Better Mount HUD Port"
+filename = "bettermounthudport-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eJavP8Jd/versions/C9Pkk9o0/bettermounthudport-1.0.0.jar"
+hash-format = "sha512"
+hash = "daa34c338df1b365412352db2ec1440f78633f479a5d1f8a74b36fda6b3eca8897bc7cbf0be64dfe8e45bae3e80f10cb01ce99ecd05b70da3cf4d2121ddfffbe"
+
+[update]
+[update.modrinth]
+mod-id = "eJavP8Jd"
+version = "C9Pkk9o0"

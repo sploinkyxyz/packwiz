@@ -1,13 +1,13 @@
 name = "Ube's Delight"
-filename = "ubesdelight-neoforge-1.21.1-0.4.15.jar"
+filename = "ubesdelight-neoforge-1.21.1-0.4.16.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PYjpoAys/versions/hxl0dMZ3/ubesdelight-neoforge-1.21.1-0.4.15.jar"
+url = "https://cdn.modrinth.com/data/PYjpoAys/versions/t5FZh6iF/ubesdelight-neoforge-1.21.1-0.4.16.jar"
 hash-format = "sha512"
-hash = "2a9ab346f3575b4da5f87e1ca2ecbf90fde39ab8ec68c513194fda31b28100dfe73b6f0f87d0ed300bd73a655558a4fcbf09b668074ea20b638d0db87390806c"
+hash = "f875179c59e9e125abfa02cd2c14b1dc2befa8a89ca4cd04bcdefefeebfdb1a7c2bdfd2489e36083f9e6125bb541eb64c267d3f93cb61b8d6155eb03ed674914"
 
 [update]
 [update.modrinth]
 mod-id = "PYjpoAys"
-version = "hxl0dMZ3"
+version = "t5FZh6iF"
