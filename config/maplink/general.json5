@@ -1,0 +1,21 @@
+{
+	"enabled": true,
+	"serverEntries": [
+		{
+			"maptype": "Squaremap",
+			"ip": "130.162.169.147",
+			"link": "http://130.162.169.147:8080"
+		},
+		{
+			"maptype": "Squaremap",
+			"ip": "sploinky.xyz",
+			"link": "http://130.162.169.147:8080"
+		},
+                {
+			"maptype": "Squaremap",
+			"ip": "yoinky.sploinky.xyz",
+			"link": "http://130.162.169.147:8080"
+		}
+	],
+	"configVersionDoNotEdit": 2
+}

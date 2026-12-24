@@ -361,6 +361,10 @@ file = "config/luckyswardrobe-common.toml"
 hash = "5309a9d0200a70edf9c63a1cebec5edb9e4d9758a462a8b4ecb977c674a941b9"
 
 [[files]]
+file = "config/maplink/general.json5"
+hash = "5794e9303beda0e1aa534658da7b40862a336adf8d7a436e206619775e55db2b"
+
+[[files]]
 file = "config/matlib/matlib.properties"
 hash = "06e2535def68589f21975afe71eefebda69c95f31ad482818679cc020069ec3a"
 
@@ -717,6 +721,11 @@ file = "config/youkaisfeasts-server.toml"
 hash = "d345be6a77cb6702cd7b6527e9c731db48750fcd9da454c6367ca56c3fc75b94"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
+metafile = true
+
+[[files]]
 file = "mods/addonslib.pw.toml"
 hash = "487344fb90cd5c294e8b6e8922ce7cfd436d78b1b8880b5029046aa419d5d277"
 metafile = true
@@ -734,6 +743,11 @@ metafile = true
 [[files]]
 file = "mods/another-furniture.pw.toml"
 hash = "846290a7a2b0af86414001d097ddc694b58266f8e9f57e3d381fda3e64e81212"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
@@ -794,6 +808,11 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+metafile = true
+
+[[files]]
+file = "mods/bobby-reneoforged.pw.toml"
+hash = "5be371e4ac8c4543824badc197937d8c04e15d2e1ef609875d7b3f63eed81aeb"
 metafile = true
 
 [[files]]
@@ -1042,6 +1061,11 @@ hash = "eedcb7fff4e1e6e1e9b81920521277596b0907b0de377f06dc306d2d6624c69d"
 metafile = true
 
 [[files]]
+file = "mods/first-person-model.pw.toml"
+hash = "091b33eeeb73bfd277a2faa38d5b5b1642a0af5a8194454f1bae979192b5210a"
+metafile = true
+
+[[files]]
 file = "mods/flower-patch.pw.toml"
 hash = "d6754d75d973469f3afb4f0f6178725aa54c5192110afee6f3cfa2c6c36a5572"
 metafile = true
@@ -1282,6 +1306,11 @@ hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
 metafile = true
 
 [[files]]
+file = "mods/maplink.pw.toml"
+hash = "a09fb4b2a5b629a6ce3ab02236c62c572093172a7ab7519e84c149d45efbfafd"
+metafile = true
+
+[[files]]
 file = "mods/matlib.pw.toml"
 hash = "51516b07f07ebf503f41198fd0c725b3465a7b2fd39df125caf561a57ce1367f"
 metafile = true
@@ -1323,7 +1352,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "0fb88137b7610b0400798961bbd9af93a9ec839ad87a90e2cdb17e022ca3e27a"
+hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
 metafile = true
 
 [[files]]
@@ -1339,6 +1368,11 @@ metafile = true
 [[files]]
 file = "mods/moreculling.pw.toml"
 hash = "e484cc8f8f03940addbb053b09e9efd2804785d95240719b81393942eb3883d3"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
@@ -1379,6 +1413,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
@@ -1443,7 +1482,7 @@ metafile = true
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
-hash = "3d6b62e7d81693e22f88513d2cc591951d7fd1fd49db15437aaf4a5ebd1fdebb"
+hash = "9e45d785072b27898665e7b90362f8115294a144c2ed252639cce60d0611af90"
 metafile = true
 
 [[files]]
@@ -1459,6 +1498,11 @@ metafile = true
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
+file = "mods/roxy.pw.toml"
+hash = "08657c6455adc37923bd1066183608e8f3809bf4c9fb19548438a578632a8974"
 metafile = true
 
 [[files]]
@@ -1513,7 +1557,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodiumleafculling.pw.toml"
-hash = "e0dd44563f8a60fe2f0ede71d7e9f670d943e9e5182211a97ff8a4ed3cc96aa5"
+hash = "652d7a585850967b7e9147c09ff0aee63b43fc5f6740a978d82832f1405b4438"
 metafile = true
 
 [[files]]
@@ -1533,7 +1577,7 @@ metafile = true
 
 [[files]]
 file = "mods/squaremap.pw.toml"
-hash = "2025a366af748e77e7df6fea1d736a8bdf05dc97503eb64bf13964f7bc2136b2"
+hash = "e13f7564c66d7cd8fcad6e7c973cec01c51298445385f65a995d2d469e08497d"
 metafile = true
 
 [[files]]
@@ -1669,6 +1713,11 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
+metafile = true
+
+[[files]]
+file = "packwiz-installer-bootstrap.pw.toml"
+hash = "bc1809c60d95fd0b7342884cb628eab08cb01fd8e407ce12cd0d4a4d2fd8a029"
 metafile = true
 
 [[files]]
