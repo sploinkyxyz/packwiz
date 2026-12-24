@@ -11,3 +11,6 @@ hash = "0bc9468baf24c09352b32036c788051df5d0d2d2aeebd51b7d8d316735adfbba2309d1fb
 [update.modrinth]
 mod-id = "M25bkObt"
 version = "olB3WPz6"
+[update.curseforge]
+file-id = 10577627
+project-id = 1089479

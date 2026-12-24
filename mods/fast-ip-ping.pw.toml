@@ -11,3 +11,6 @@ hash = "1dec7b3d5d6cb424c57c42cd6bf050efcc230c5181949c5535ba36e34a6031421d71c2d4
 [update.modrinth]
 mod-id = "9mtu0sUO"
 version = "vf74cTxe"
+[update.curseforge]
+file-id = 10221522
+project-id = 904356

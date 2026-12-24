@@ -11,3 +11,6 @@ hash = "191a9a887858b03fd70136385359f674bc1ea00c45ee977b5cb56bd47f8a6da7366ef88b
 [update.modrinth]
 mod-id = "A70uPga2"
 version = "wG6fHP4x"
+[update.curseforge]
+file-id = 10157519
+project-id = 1340072

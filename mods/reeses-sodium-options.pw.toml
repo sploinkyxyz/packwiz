@@ -11,3 +11,6 @@ hash = "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f9
 [update.modrinth]
 mod-id = "Bh37bMuy"
 version = "j25gmOs5"
+[update.curseforge]
+file-id = 10158855
+project-id = 511319

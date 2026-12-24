@@ -11,3 +11,6 @@ hash = "a67590edb16f90057df914c0c5d2b8778e4313bb7ab150c045f0769b595087cceac33c2a
 [update.modrinth]
 mod-id = "s9hF9QGp"
 version = "htDTKUPk"
+[update.curseforge]
+file-id = 9412512
+project-id = 581009

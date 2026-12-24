@@ -11,3 +11,6 @@ hash = "ea5517b7f5da418a8927dc9c36e7cd4297ecc36f7c93ce930608c9f500270ccb6b647330
 [update.modrinth]
 mod-id = "jlNms3Jp"
 version = "PoltHx1P"
+[update.curseforge]
+file-id = 7009857
+project-id = 1340480

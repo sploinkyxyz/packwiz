@@ -11,3 +11,6 @@ hash = "6e40c6f6fa3e8a82ad018a8bfe39b79b3117d6567d6dd8205780d823dd8af1785d4a5a85
 [update.modrinth]
 mod-id = "EltpO5cN"
 version = "ptToQiRD"
+[update.curseforge]
+file-id = 10428478
+project-id = 361276

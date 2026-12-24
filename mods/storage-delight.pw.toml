@@ -11,3 +11,6 @@ hash = "9acf5df836d82c2ca7a58efa6fd3848516d64b7de75b71a7b9a85d256aedd9c2e587f436
 [update.modrinth]
 mod-id = "LTTvOp5L"
 version = "7I2UUB9l"
+[update.curseforge]
+file-id = 8908145
+project-id = 979761

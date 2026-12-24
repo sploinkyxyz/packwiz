@@ -11,3 +11,6 @@ hash = "c1e74ce833887f40af0939a373a77a7ed865ad0dfcbf17441f55f0e77ba0b2bd662f4ab7
 [update.modrinth]
 mod-id = "s9gIPDom"
 version = "AvgeQoZm"
+[update.curseforge]
+file-id = 8283217
+project-id = 901503

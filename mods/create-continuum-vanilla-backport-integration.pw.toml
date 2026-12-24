@@ -11,3 +11,6 @@ hash = "0fa8561169103e728ef3fdbcc651e302b1242bf990c38031787c85cd4f72a815459d4dcb
 [update.modrinth]
 mod-id = "qGSCOjVE"
 version = "B6xXrx6O"
+[update.curseforge]
+file-id = 8137708
+project-id = 1552396

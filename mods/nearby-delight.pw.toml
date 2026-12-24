@@ -11,3 +11,6 @@ hash = "7463ba01d16466ccef418d8a475a8c32e80c3b3eba34ab77e875d02fac9e4bdff802d64f
 [update.modrinth]
 mod-id = "Slu3aax4"
 version = "3N1WOB8N"
+[update.curseforge]
+file-id = 9966888
+project-id = 1633042

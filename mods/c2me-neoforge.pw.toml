@@ -11,3 +11,6 @@ hash = "ad5675893a856663659b4d73285d154615e6c1924fef0f52513e3f07895ba474e3629778
 [update.modrinth]
 mod-id = "COlSi5iR"
 version = "VACgDPOc"
+[update.curseforge]
+file-id = 9344813
+project-id = 533097

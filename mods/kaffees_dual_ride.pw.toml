@@ -11,3 +11,6 @@ hash = "91e5bf39ca2321154b11f181e8f79e2de63a01d3f13d7c605005a1b674b72b536ef5401d
 [update.modrinth]
 mod-id = "dv1QW2PN"
 version = "SmBGoSyl"
+[update.curseforge]
+file-id = 9221825
+project-id = 683156

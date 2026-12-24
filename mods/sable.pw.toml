@@ -11,3 +11,6 @@ hash = "3256611d44bb29e496e529adbaa00e9c7afea63b8f78241ee75bc8109d84526e32d92f04
 [update.modrinth]
 mod-id = "T9PomCSv"
 version = "vmXpTRHT"
+[update.curseforge]
+file-id = 10459668
+project-id = 1312371

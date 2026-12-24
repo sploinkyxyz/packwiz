@@ -11,3 +11,6 @@ hash = "f875179c59e9e125abfa02cd2c14b1dc2befa8a89ca4cd04bcdefefeebfdb1a7c2bdfd24
 [update.modrinth]
 mod-id = "PYjpoAys"
 version = "t5FZh6iF"
+[update.curseforge]
+file-id = 10514946
+project-id = 903894

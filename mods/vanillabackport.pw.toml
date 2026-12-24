@@ -11,3 +11,6 @@ hash = "89b0fbe66fb26cbc74d8ba55d2e6c76ea9652a0812582a955b1f32604a1d033f2be59f06
 [update.modrinth]
 mod-id = "6xwxDTgf"
 version = "mGS7BxD4"
+[update.curseforge]
+file-id = 9318571
+project-id = 417430

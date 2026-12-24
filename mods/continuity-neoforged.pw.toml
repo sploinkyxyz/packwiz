@@ -11,3 +11,6 @@ hash = "cacc30c6fcd28fd9c92c851f081dd716d56476589de5a09cec4fad17978f817ff91fe0b4
 [update.modrinth]
 mod-id = "AOAMhINn"
 version = "ZVvS4G6l"
+[update.curseforge]
+file-id = 10252125
+project-id = 1679396

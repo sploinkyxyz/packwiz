@@ -11,3 +11,6 @@ hash = "23c50dc3d75da96d87b065381e32a979528017f872d056bf1cb012e085122734ab218ea8
 [update.modrinth]
 mod-id = "OnlVIpq5"
 version = "9vSFkDAr"
+[update.curseforge]
+file-id = 8393202
+project-id = 1460602

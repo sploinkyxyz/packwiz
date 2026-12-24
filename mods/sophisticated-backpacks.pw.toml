@@ -11,3 +11,6 @@ hash = "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685e
 [update.modrinth]
 mod-id = "TyCTlI4b"
 version = "vhkbiwCN"
+[update.curseforge]
+file-id = 10219337
+project-id = 422301

@@ -11,3 +11,6 @@ hash = "7aaa18856b781e50339fd407795d1b42aa2fa78308bb3db1ad7ffd259cfa2f7156437247
 [update.modrinth]
 mod-id = "vBbPDuOs"
 version = "fqFbbxlH"
+[update.curseforge]
+file-id = 10297730
+project-id = 1104882

@@ -11,3 +11,6 @@ hash = "02a8d28242df115b4104b05590deeace973f8f30f94a5c42698164b00bf1a17f1a3237e7
 [update.modrinth]
 mod-id = "pntvHkib"
 version = "ghw5rsO3"
+[update.curseforge]
+file-id = 9784890
+project-id = 1302447

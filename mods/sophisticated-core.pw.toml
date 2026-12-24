@@ -12,3 +12,6 @@ hash = "e12b8815b7f29e917c13556f8a8aad852cbb9512463ae7c2ac5171bce8d41935c76a39d4
 [update.modrinth]
 mod-id = "nmoqTijg"
 version = "MeaGiakb"
+[update.curseforge]
+file-id = 10407985
+project-id = 618298

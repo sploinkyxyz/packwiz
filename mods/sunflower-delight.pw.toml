@@ -11,3 +11,6 @@ hash = "5c12b4a0c2b7c993872377a0ac4a009f0b2490d810748fcbff261a4dc54b647556d7cb76
 [update.modrinth]
 mod-id = "meomOFXx"
 version = "PoLDY88t"
+[update.curseforge]
+file-id = 10411720
+project-id = 971872
