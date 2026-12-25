@@ -1,724 +1,724 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/NoChatReports/NCR-Client.json"
+file = "config/yosbr/config/NoChatReports/NCR-Client.json"
 hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
 
 [[files]]
-file = "config/NoChatReports/NCR-Common.json"
+file = "config/yosbr/config/NoChatReports/NCR-Common.json"
 hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
 
 [[files]]
-file = "config/NoChatReports/NCR-Encryption.json"
+file = "config/yosbr/config/NoChatReports/NCR-Encryption.json"
 hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
 
 [[files]]
-file = "config/NoChatReports/NCR-ServerPreferences.json"
+file = "config/yosbr/config/NoChatReports/NCR-ServerPreferences.json"
 hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
 
 [[files]]
-file = "config/NoChatReports/README.md"
+file = "config/yosbr/config/NoChatReports/README.md"
 hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
-file = "config/addonslib-common.toml"
+file = "config/yosbr/config/addonslib-common.toml"
 hash = "d041026e6112bde28569652e819b0a945503a1b07c7e547e516a20917bae1118"
 
 [[files]]
-file = "config/aeronautics-client.toml"
+file = "config/yosbr/config/aeronautics-client.toml"
 hash = "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a"
 
 [[files]]
-file = "config/aeronautics-server.toml"
+file = "config/yosbr/config/aeronautics-server.toml"
 hash = "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514"
 
 [[files]]
-file = "config/amendments-client.toml"
+file = "config/yosbr/config/amendments-client.toml"
 hash = "90e65081224d1799ac5c6033501436d24b6330352f55fa4e6b859819df991520"
 
 [[files]]
-file = "config/amendments-common.toml"
+file = "config/yosbr/config/amendments-common.toml"
 hash = "3f5aa9e70da612648a3135e1c21f94bbd06df011eb954ff15d3411eb8f6d46dc"
 
 [[files]]
-file = "config/arts_and_crafts-common.toml"
+file = "config/yosbr/config/arts_and_crafts-common.toml"
 hash = "7cfcf6b7f6f1446e9c87a104419c4aa8fbfc8b8bbd86bf05b322123abb1cc45c"
 
 [[files]]
-file = "config/betterzoom-client.toml"
+file = "config/yosbr/config/betterzoom-client.toml"
 hash = "485fd524f54f4194835e47d4a598caab2e7cb1f489ef93d617ae7ba3655470e4"
 
 [[files]]
-file = "config/biomesoplenty/biome_toggles.json"
+file = "config/yosbr/config/biomesoplenty/biome_toggles.json"
 hash = "adcd92e2dd2d6ca3528b4ded3a159fce6f4a3951e815d60494dc277d12289106"
 
 [[files]]
-file = "config/biomesoplenty/gameplay.toml"
+file = "config/yosbr/config/biomesoplenty/gameplay.toml"
 hash = "b9abd11468b8f1a0a56024f78e27cc6d79c2cce4cce8754b1ba4f0f44289a741"
 
 [[files]]
-file = "config/biomesoplenty/generation.toml"
+file = "config/yosbr/config/biomesoplenty/generation.toml"
 hash = "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030"
 
 [[files]]
-file = "config/brewinandchewin-client.toml"
+file = "config/yosbr/config/brewinandchewin-client.toml"
 hash = "8e7861a1c13f1169b024f17922e99eed9e7b2c9799c949c00c51ebda216e56f9"
 
 [[files]]
-file = "config/brewinandchewin-common.toml"
+file = "config/yosbr/config/brewinandchewin-common.toml"
 hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
-file = "config/carryon-client.toml"
+file = "config/yosbr/config/carryon-client.toml"
 hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
 
 [[files]]
-file = "config/carryon-common.toml"
+file = "config/yosbr/config/carryon-common.toml"
 hash = "61413d3baf24cd7106e2be4c2f62b0ede74258051daf0ed2a157ad7b3a73d1aa"
 
 [[files]]
-file = "config/comforts-common.toml"
+file = "config/yosbr/config/comforts-common.toml"
 hash = "1f21c10bfce9cd25aea641046a79df88867f68ba8ba3838a5e1662521f9f06a2"
 
 [[files]]
-file = "config/comforts-server.toml"
+file = "config/yosbr/config/comforts-server.toml"
 hash = "f6df47d3f1002fde8d9e59c8068acbc39e976b3392e8fd528dc9b38b2856c5a0"
 
 [[files]]
-file = "config/connectiblechains.json"
+file = "config/yosbr/config/connectiblechains.json"
 hash = "78b1a5a40cd1d77d1cb398caace579d26a0bef206c62389c8ad4d35739f1ba47"
 
 [[files]]
-file = "config/cosmeticarmorreworked-client.json"
+file = "config/yosbr/config/cosmeticarmorreworked-client.json"
 hash = "340cd61fabf60cf2f1a2199afb2cac891d567145823d80df25aa0984d9d13d75"
 
 [[files]]
-file = "config/cosmeticarmorreworked-common.json"
+file = "config/yosbr/config/cosmeticarmorreworked-common.json"
 hash = "e9ae046049d8548ae9c96902aab751e97fed0fdae7b73aff712eefa5cdbaf05f"
 
 [[files]]
-file = "config/crabbersdelight-common.toml"
+file = "config/yosbr/config/crabbersdelight-common.toml"
 hash = "322be74b37eada9e27615900ed06ce99d87fa027ad45237437fb5e86e0e6461b"
 
 [[files]]
-file = "config/create-client-1.toml.bak"
+file = "config/yosbr/config/create-client-1.toml.bak"
 hash = "e20f6769fd946b918f24cfd54a422a599faa43394ee9a33012e645102a366da3"
 
 [[files]]
-file = "config/create-client.toml"
+file = "config/yosbr/config/create-client.toml"
 hash = "1294948463b268551548b987c80e1b1fe63f5974ce1dd7de2a8954fa59d1d7c3"
 
 [[files]]
-file = "config/create-common.toml"
+file = "config/yosbr/config/create-common.toml"
 hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 
 [[files]]
-file = "config/create-server-1.toml.bak"
+file = "config/yosbr/config/create-server-1.toml.bak"
 hash = "d063982581108b8c7ed6c670c4f4a302abe39be7bfeb565de96b8d9d880426cd"
 
 [[files]]
-file = "config/create-server.toml"
+file = "config/yosbr/config/create-server.toml"
 hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
 
 [[files]]
-file = "config/creativecore-client.json"
+file = "config/yosbr/config/creativecore-client.json"
 hash = "acb6c8c1394d4d6f2d0c98d5c314c5ef8ad34b8a76f0a420fc596733bcbc51ac"
 
 [[files]]
-file = "config/creativecore.json"
+file = "config/yosbr/config/creativecore.json"
 hash = "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef"
 
 [[files]]
-file = "config/curios-client.toml"
+file = "config/yosbr/config/curios-client.toml"
 hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
 
 [[files]]
-file = "config/curios-common.toml"
+file = "config/yosbr/config/curios-common.toml"
 hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
 
 [[files]]
-file = "config/curios-server.toml"
+file = "config/yosbr/config/curios-server.toml"
 hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
-file = "config/dimworldborder-server.toml"
+file = "config/yosbr/config/dimworldborder-server.toml"
 hash = "5e90d94e38048d96744646ba008b847d26f4108c26c379fef0dcae74bcf06c47"
 
 [[files]]
-file = "config/dustydecorations-client.toml"
+file = "config/yosbr/config/dustydecorations-client.toml"
 hash = "afa9239cb398ea84156cff797a94179cdd0f7bffe688b371bd2ec74d67bf39b8"
 
 [[files]]
-file = "config/emf_compat.json"
+file = "config/yosbr/config/emf_compat.json"
 hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
 
 [[files]]
-file = "config/endersdelight-common.toml"
+file = "config/yosbr/config/endersdelight-common.toml"
 hash = "d68030c4d35298f600c8ac5b0db3421c67e8620db1a2232eed07fe9d9d853630"
 
 [[files]]
-file = "config/ends_delight-common.toml"
+file = "config/yosbr/config/ends_delight-common.toml"
 hash = "4350c3a728be0744603007090263282dbbe083b1ef372257428ef6262b822976"
 
 [[files]]
-file = "config/enhanced_bes.properties"
+file = "config/yosbr/config/enhanced_bes.properties"
 hash = "668fcf0312e694299ab0c7874fa7a99611567734eb9a5b4f37aeef5c84061cb9"
 
 [[files]]
-file = "config/entity_model_features.json"
+file = "config/yosbr/config/entity_model_features.json"
 hash = "26f7d8c8711c243656b15279f6e2d2694199356d8b8296b02584cab688f530a1"
 
 [[files]]
-file = "config/entity_texture_features.json"
+file = "config/yosbr/config/entity_texture_features.json"
 hash = "bd66edf9d1a72cd717bbe9b17b41ffd16963b089493e5ddae3d3ad69153105ba"
 
 [[files]]
-file = "config/etf_warnings.json"
+file = "config/yosbr/config/etf_warnings.json"
 hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
-file = "config/evenmore_instrument_configs.toml"
+file = "config/yosbr/config/evenmore_instrument_configs.toml"
 hash = "472b4e587b86e5e66eae64b64f0f769c651632948d0892a7d3ac3c7316479e84"
 
 [[files]]
-file = "config/everycomp-client.toml"
+file = "config/yosbr/config/everycomp-client.toml"
 hash = "88b1db478a0ee9c37e9ec28335b204a966fe17e9ba0310bcf2caffd28b5589a5"
 
 [[files]]
-file = "config/everycomp-common.toml"
+file = "config/yosbr/config/everycomp-common.toml"
 hash = "6bccd9a5af80821fe4b83ea397da43adac0b8511bfb7d3b297c038f2b69da8f1"
 
 [[files]]
-file = "config/everycomp-entries-1.toml.bak"
+file = "config/yosbr/config/everycomp-entries-1.toml.bak"
 hash = "afe8e105d52101ab3df302c70f7a66f3b71a7dd4774f195fd97fad9024e14bb1"
 
 [[files]]
-file = "config/everycomp-entries-2.toml.bak"
+file = "config/yosbr/config/everycomp-entries-2.toml.bak"
 hash = "d0f460cde9cee8cb7a6ce1a0041ec214f4f092c0619ca2acbb9f3ddf0c37a2d6"
 
 [[files]]
-file = "config/everycomp-entries.toml"
+file = "config/yosbr/config/everycomp-entries.toml"
 hash = "18119283390b878cb55bcd6ba61a90ceb1bed817a8f02e2cdd1922c3864eada3"
 
 [[files]]
-file = "config/everycomp-hazardous.toml"
+file = "config/yosbr/config/everycomp-hazardous.toml"
 hash = "ee0a62a6343886f8c93798e6507e66020f2925844057c4d116f793ae6fb3e062"
 
 [[files]]
-file = "config/expandeddelight-common.toml"
+file = "config/yosbr/config/expandeddelight-common.toml"
 hash = "e49e9e593220f269e65ab5940a850b743356376cddb357e6f765b11fa571e6bd"
 
 [[files]]
-file = "config/fairylights-common.toml"
+file = "config/yosbr/config/fairylights-common.toml"
 hash = "c32262e467c4b0c06967e05f18e8db999425eae5ef1318a48e0c23d22cba519e"
 
 [[files]]
-file = "config/farmersdelight-client.toml"
+file = "config/yosbr/config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
 
 [[files]]
-file = "config/farmersdelight-common.toml"
+file = "config/yosbr/config/farmersdelight-common.toml"
 hash = "0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06"
 
 [[files]]
-file = "config/farmersdelight_extended-common.toml"
+file = "config/yosbr/config/farmersdelight_extended-common.toml"
 hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
-file = "config/farmersexpanse-common.toml"
+file = "config/yosbr/config/farmersexpanse-common.toml"
 hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
-file = "config/ferritecore-mixin.toml"
+file = "config/yosbr/config/ferritecore-mixin.toml"
 hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
 
 [[files]]
-file = "config/flowerpatch-common.toml"
+file = "config/yosbr/config/flowerpatch-common.toml"
 hash = "c5abd674719a4258768567dcfec27516ac60361356194edab6d428d499e6de4c"
 
 [[files]]
-file = "config/flywheel-client.toml"
+file = "config/yosbr/config/flywheel-client.toml"
 hash = "49414280350d38397bb99dc9f721e07e8d3d17920094455f08ae10079d460d9a"
 
 [[files]]
-file = "config/fml.toml"
+file = "config/yosbr/config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
-file = "config/fruitsdelight-common.toml"
+file = "config/yosbr/config/fruitsdelight-common.toml"
 hash = "2558187720f76c331375142b757590cb2dd2e25407858181a8abdbe7bdf88832"
 
 [[files]]
-file = "config/fruitsdelight-server.toml"
+file = "config/yosbr/config/fruitsdelight-server.toml"
 hash = "0db56783634c7980a9b65151e27aaf9d2c394f2de98c164a93b7e21fad013c65"
 
 [[files]]
-file = "config/fungidelight-common.toml"
+file = "config/yosbr/config/fungidelight-common.toml"
 hash = "11f7a32fd02580bc890e15577c51d89892775e6fd9fd7da5039d278c564ebe69"
 
 [[files]]
-file = "config/gemsrealm-common.toml"
+file = "config/yosbr/config/gemsrealm-common.toml"
 hash = "d1fdf4ccb1c32189cb13df29c243dc919e406ceffa33c5b45e7b9e31d495907e"
 
 [[files]]
-file = "config/gemsrealm-hazardous.toml"
+file = "config/yosbr/config/gemsrealm-hazardous.toml"
 hash = "3caa04ba85a4fa0cb322be045458a95258027dbe3d40717c46cb5d7e9968d1ba"
 
 [[files]]
-file = "config/genshinstrument-client.toml"
+file = "config/yosbr/config/genshinstrument-client.toml"
 hash = "e781375e9c83de2b66ba7e01d169d083e3169b073038910acdf14d0f85be697b"
 
 [[files]]
-file = "config/grieflogger/grieflogger.sqlite"
+file = "config/yosbr/config/grieflogger/grieflogger.sqlite"
 hash = "8cc9127fcf1a3adec9089257adba7722a3ada433edf6c07daf22c5485cc7e10f"
 
 [[files]]
-file = "config/grieflogger/griefloggerrollbackaddon-common.toml"
+file = "config/yosbr/config/grieflogger/griefloggerrollbackaddon-common.toml"
 hash = "2382ad0c7fb1ae3ba732f107360bfc7a91c689bdddbdb56266e893db0d29dbfd"
 
 [[files]]
-file = "config/iris-excluded.json"
+file = "config/yosbr/config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
-file = "config/iris.properties"
+file = "config/yosbr/config/iris.properties"
 hash = "e6e7affd5d86c7efac135f3fd96addb47a0596f6a37c8fa08be77f96a508070a"
 
 [[files]]
-file = "config/jei/blacklist.json"
+file = "config/yosbr/config/jei/blacklist.json"
 hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
-file = "config/jei/client/default/jei-client.ini"
+file = "config/yosbr/config/jei/client/default/jei-client.ini"
 hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
 
 [[files]]
-file = "config/jei/client/default/jei-colors.ini"
+file = "config/yosbr/config/jei/client/default/jei-colors.ini"
 hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
 
 [[files]]
-file = "config/jei/client/default/jei-debug.ini"
+file = "config/yosbr/config/jei/client/default/jei-debug.ini"
 hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
 
 [[files]]
-file = "config/jei/client/default/jei-mod-id-format.ini"
+file = "config/yosbr/config/jei/client/default/jei-mod-id-format.ini"
 hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
-file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+file = "config/yosbr/config/jei/client/ingredient-list-mod-sort-order.ini"
 hash = "291cf922f061facd6eefd68da35be3110923a72bd263366ae2d950e6e9fc79fa"
 
 [[files]]
-file = "config/jei/client/ingredient-list-type-sort-order.ini"
+file = "config/yosbr/config/jei/client/ingredient-list-type-sort-order.ini"
 hash = "9c6c1c0e70a84a9f59399679f6ff5bc77cc1c39571d0a5453d2afa7d29fbcf51"
 
 [[files]]
-file = "config/jei/client/recipe-category-sort-order.ini"
+file = "config/yosbr/config/jei/client/recipe-category-sort-order.ini"
 hash = "7554fba66870d7726bf4c514d27f167c3ab3def6837d86ca9adb8d544bbe85c1"
 
 [[files]]
-file = "config/jei/server/world/default/jei-server.ini"
+file = "config/yosbr/config/jei/server/world/default/jei-server.ini"
 hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
-file = "config/jei/world/server/Minecraft Server (130_162_169_147)/lookupHistory.json"
+file = "config/yosbr/config/jei/world/server/Minecraft Server (130_162_169_147)/lookupHistory.json"
 hash = "2f09c24d3500eb416196d6519fabf5e2f08918ebec87dbf8683dc36d631eac68"
 
 [[files]]
-file = "config/l2configs/l2core-client.toml"
+file = "config/yosbr/config/l2configs/l2core-client.toml"
 hash = "1a16bebe5a1fb9f6e3a81fd00bbaf20cfe28b15de54be97caddf21b638c26f84"
 
 [[files]]
-file = "config/l2configs/l2damagetracker-server.toml"
+file = "config/yosbr/config/l2configs/l2damagetracker-server.toml"
 hash = "6d28810ba07b69d97a23a4ba23cb6d4d9df2b4f40681333eea4d77d14c16c2d7"
 
 [[files]]
-file = "config/lithium.properties"
+file = "config/yosbr/config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
 [[files]]
-file = "config/lmb-common.toml"
+file = "config/yosbr/config/lmb-common.toml"
 hash = "2ac6451ee809f2d8771b889dbc9fee0b6acdfbdf6a0cbbe00a452f9b0e33cb9f"
 
 [[files]]
-file = "config/locksmith-common.toml"
+file = "config/yosbr/config/locksmith-common.toml"
 hash = "9bcbe137c08c4984bfe9b20669911a86c0156a0fb183a6e837079450f1ff07c0"
 
 [[files]]
-file = "config/lodestone-client.toml"
+file = "config/yosbr/config/lodestone-client.toml"
 hash = "c088a5e2ac97282375f0c346ced0647f0b76d09e62f0e37342b52dcba17f43c3"
 
 [[files]]
-file = "config/lootr-client.toml"
+file = "config/yosbr/config/lootr-client.toml"
 hash = "2e0eed967110c4fb2639f778388f5ea64a82781ccf75cdf43f44a971ed9c6b27"
 
 [[files]]
-file = "config/lootr-common.toml"
+file = "config/yosbr/config/lootr-common.toml"
 hash = "4723a176b1e5fe7a42013245bb284ad240ba147cc8f3fac3d2d78e12b6f5eb5b"
 
 [[files]]
-file = "config/luckyswardrobe-common.toml"
+file = "config/yosbr/config/luckyswardrobe-common.toml"
 hash = "5309a9d0200a70edf9c63a1cebec5edb9e4d9758a462a8b4ecb977c674a941b9"
 
 [[files]]
-file = "config/maplink/general.json5"
-hash = "5794e9303beda0e1aa534658da7b40862a336adf8d7a436e206619775e55db2b"
+file = "config/yosbr/config/maplink/general.json5"
+hash = "160d23ae590a40c5d52692ae50c3ceb3a69114b7440482db0553da74eab4bfc4"
 
 [[files]]
-file = "config/matlib/matlib.properties"
+file = "config/yosbr/config/matlib/matlib.properties"
 hash = "06e2535def68589f21975afe71eefebda69c95f31ad482818679cc020069ec3a"
 
 [[files]]
-file = "config/mezz_config/client/default/settings.ini"
+file = "config/yosbr/config/mezz_config/client/default/settings.ini"
 hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
 
 [[files]]
-file = "config/midnightlib.json"
+file = "config/yosbr/config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
 [[files]]
-file = "config/mod_menu-client.toml"
+file = "config/yosbr/config/mod_menu-client.toml"
 hash = "23f4eef6416246091965cd2459a50dca56e57a2c01fc2f9354f0c09efddf4d75"
 
 [[files]]
-file = "config/modernfix-common.toml"
+file = "config/yosbr/config/modernfix-common.toml"
 hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
 [[files]]
-file = "config/modernfix-mixins.properties"
+file = "config/yosbr/config/modernfix-mixins.properties"
 hash = "dd545602d84861d3c9bf7f23e751a44a89d43560a6d8827dd212f45cfd357863"
 
 [[files]]
-file = "config/moonlight-client.toml"
+file = "config/yosbr/config/moonlight-client.toml"
 hash = "1f6e62e41cc79680d2d013ccef8047a5ff085e8a4e636eaf7bf516e767ac0c0a"
 
 [[files]]
-file = "config/moonlight-common.toml"
+file = "config/yosbr/config/moonlight-common.toml"
 hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
 
 [[files]]
-file = "config/muffins_thaidelight.json"
+file = "config/yosbr/config/muffins_thaidelight.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
-file = "config/mynethersdelight-common.toml"
+file = "config/yosbr/config/mynethersdelight-common.toml"
 hash = "ed80b58d749ad2ef5bdfb09cbd8813e1ffc029fc7f29be81c07d47932b7e05f6"
 
 [[files]]
-file = "config/nearbydelight-client.toml"
+file = "config/yosbr/config/nearbydelight-client.toml"
 hash = "933aa5f9a7f003e47590ed44d76d446431a3873307c4b401c7c9d74f7546db10"
 
 [[files]]
-file = "config/nearbydelight-server.toml"
+file = "config/yosbr/config/nearbydelight-server.toml"
 hash = "b246f966fd3e8e253276027f10e7a418afff174b4bcd2c162e8011835c5265bc"
 
 [[files]]
-file = "config/neoforge-client.toml"
+file = "config/yosbr/config/neoforge-client.toml"
 hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
 
 [[files]]
-file = "config/neoforge-common.toml"
+file = "config/yosbr/config/neoforge-common.toml"
 hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
 
 [[files]]
-file = "config/neoforge-server.toml"
+file = "config/yosbr/config/neoforge-server.toml"
 hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 
 [[files]]
-file = "config/newyearsdelight-client.toml"
+file = "config/yosbr/config/newyearsdelight-client.toml"
 hash = "367ee8d9c942a04917bceb2f845b83c9ac231d76f266e4a06fa99e602496a1d4"
 
 [[files]]
-file = "config/newyearsdelight-common.toml"
+file = "config/yosbr/config/newyearsdelight-common.toml"
 hash = "8bfe1f2f06f0f611ff566124606d5b3e07bd26a7de4aecb32cc790e30c3b334d"
 
 [[files]]
-file = "config/offroad-server.toml"
+file = "config/yosbr/config/offroad-server.toml"
 hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
-file = "config/ponder-client.toml"
+file = "config/yosbr/config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
-file = "config/ramadandelight-common.toml"
+file = "config/yosbr/config/ramadandelight-common.toml"
 hash = "e61d6fd7cbb2d5350fb9e4014562d238f49d54130d63a80f0a0190728f8a2468"
 
 [[files]]
-file = "config/rusticdelight-common.toml"
+file = "config/yosbr/config/rusticdelight-common.toml"
 hash = "bd047a44a6aef4e0136743da0b691a4855c69b04164a6ab790505c158342022d"
 
 [[files]]
-file = "config/sable-client.toml"
+file = "config/yosbr/config/sable-client.toml"
 hash = "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4"
 
 [[files]]
-file = "config/sable-common.toml"
+file = "config/yosbr/config/sable-common.toml"
 hash = "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1"
 
 [[files]]
-file = "config/sable-server.toml"
+file = "config/yosbr/config/sable-server.toml"
 hash = "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
 
 [[files]]
-file = "config/sawmill-common.toml"
+file = "config/yosbr/config/sawmill-common.toml"
 hash = "7fd1d021d8fab9c4b495cc9f62febced1411e819059ffa5b379d87b51a08270c"
 
 [[files]]
-file = "config/servercore/config.yml"
+file = "config/yosbr/config/servercore/config.yml"
 hash = "c85d49b04910c5b2547198c99183348f466e30ba1f23ba7009361d21130260d5"
 
 [[files]]
-file = "config/servercore/optimizations.yml"
+file = "config/yosbr/config/servercore/optimizations.yml"
 hash = "63ba7034fdf1f45f1b40798d3212f8d838f7c299fbe5795075fbafe1e2265192"
 
 [[files]]
-file = "config/simulated-client.toml"
+file = "config/yosbr/config/simulated-client.toml"
 hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
 
 [[files]]
-file = "config/simulated-server.toml"
+file = "config/yosbr/config/simulated-server.toml"
 hash = "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
 
 [[files]]
-file = "config/sliceanddice-client.toml"
+file = "config/yosbr/config/sliceanddice-client.toml"
 hash = "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d"
 
 [[files]]
-file = "config/sliceanddice-common.toml"
+file = "config/yosbr/config/sliceanddice-common.toml"
 hash = "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac"
 
 [[files]]
-file = "config/sodium-fingerprint.json"
+file = "config/yosbr/config/sodium-fingerprint.json"
 hash = "3233778ee6b3845f29b1de5ff4c98ba0aebfc97630465398a6d0973e856bd54a"
 
 [[files]]
-file = "config/sodium-mixins.properties"
+file = "config/yosbr/config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
-file = "config/sodium-options.json"
+file = "config/yosbr/config/sodium-options.json"
 hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
 
 [[files]]
-file = "config/sootychimneys-client.toml"
+file = "config/yosbr/config/sootychimneys-client.toml"
 hash = "5cc5b0f1336e3307f346bdbd035c39f4f89fe3df54ceb37d5a879be7cfac7ffb"
 
 [[files]]
-file = "config/sootychimneys-common.toml"
+file = "config/yosbr/config/sootychimneys-common.toml"
 hash = "869a0eca9d42df4a4d43c690f9f16c9220a44a8673a509919d8f1eb819c33706"
 
 [[files]]
-file = "config/sophisticatedbackpacks-common.toml"
+file = "config/yosbr/config/sophisticatedbackpacks-common.toml"
 hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
 
 [[files]]
-file = "config/sophisticatedbackpacks-server.toml"
+file = "config/yosbr/config/sophisticatedbackpacks-server.toml"
 hash = "7f5d530ffa55bec0ceba9e9907203070db6503b9fb3a0fdbb6a3134c4be01405"
 
 [[files]]
-file = "config/sophisticatedcore-client.toml"
+file = "config/yosbr/config/sophisticatedcore-client.toml"
 hash = "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f"
 
 [[files]]
-file = "config/sophisticatedcore-common.toml"
+file = "config/yosbr/config/sophisticatedcore-common.toml"
 hash = "ddfd2b40a174d798f0236c3c8931957c70c35549ec3a4485be0bd7d97caa22dd"
 
 [[files]]
-file = "config/stonezone-common.toml"
+file = "config/yosbr/config/stonezone-common.toml"
 hash = "d1fdf4ccb1c32189cb13df29c243dc919e406ceffa33c5b45e7b9e31d495907e"
 
 [[files]]
-file = "config/stonezone-hazardous.toml"
+file = "config/yosbr/config/stonezone-hazardous.toml"
 hash = "eb075cff33bddd4dea5727f79e6aff1d137c961dca8813f0394b27b967566ff0"
 
 [[files]]
-file = "config/supplementaries-client.toml"
+file = "config/yosbr/config/supplementaries-client.toml"
 hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
 
 [[files]]
-file = "config/supplementaries-common.toml"
+file = "config/yosbr/config/supplementaries-common.toml"
 hash = "8026446a8e2ac4c9f49ee6d1dc8bbe1952c19b0ed1f6b41b06dd331d40789f4d"
 
 [[files]]
-file = "config/suppsquared-common.toml"
+file = "config/yosbr/config/suppsquared-common.toml"
 hash = "a3440b61fdcd1dabfd525863005b3da7b281aab793a9a15ffa94d69b34f46449"
 
 [[files]]
-file = "config/terrablender.toml"
+file = "config/yosbr/config/terrablender.toml"
 hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
 
 [[files]]
-file = "config/ubesdelight.json"
+file = "config/yosbr/config/ubesdelight.json"
 hash = "704f492b2034f3cd28f72b18febbc5e1ea9f829b453fa41fc1cb0faa9e871143"
 
 [[files]]
-file = "config/vanillabackport-client.toml"
+file = "config/yosbr/config/vanillabackport-client.toml"
 hash = "23b509c95df546e239ae891136933a65a580448954e61eb11071de1ba406b3f7"
 
 [[files]]
-file = "config/vanillabackport-common.toml"
+file = "config/yosbr/config/vanillabackport-common.toml"
 hash = "a7a8f1d8bb8c87e6eee42ae6f87dc63506be52db2bdc772044b8fe04bd2aeb80"
 
 [[files]]
-file = "config/veggiesdelight-common.toml"
+file = "config/yosbr/config/veggiesdelight-common.toml"
 hash = "7a291d2d68be0cc93ab60f6b372dfbb1b510a6422c98f3526589ebe1d3f0557e"
 
 [[files]]
-file = "config/voicechat/category-volumes.properties"
+file = "config/yosbr/config/voicechat/category-volumes.properties"
 hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
 
 [[files]]
-file = "config/voicechat/player-volumes.properties"
+file = "config/yosbr/config/voicechat/player-volumes.properties"
 hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
 
 [[files]]
-file = "config/voicechat/translations.properties"
+file = "config/yosbr/config/voicechat/translations.properties"
 hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 
 [[files]]
-file = "config/voicechat/username-cache.json"
+file = "config/yosbr/config/voicechat/username-cache.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
-file = "config/voicechat/voicechat-client.properties"
+file = "config/yosbr/config/voicechat/voicechat-client.properties"
 hash = "9b8f497aa3959649bab85091e81d4fd80eb1dbe029f03d0fe4b352bb76c1f786"
 
 [[files]]
-file = "config/voicechat/voicechat-server.properties"
+file = "config/yosbr/config/voicechat/voicechat-server.properties"
 hash = "a23c55534c796d5e04d4cba6f8cae3b380a12229d2f7ca5d487c3d191e6d333e"
 
 [[files]]
-file = "config/waila/blacklist.json5"
+file = "config/yosbr/config/waila/blacklist.json5"
 hash = "201c132595425b9817f8ea2efe6d5772f96b7059a7cda9f6d2d81f8ea6a8b85b"
 
 [[files]]
-file = "config/waila/debug.json5"
+file = "config/yosbr/config/waila/debug.json5"
 hash = "e54d2423726125dd300297ea935fbfd82cf7c374fbd4ee2d85b7ba140e3ba97a"
 
 [[files]]
-file = "config/waila/extra/energy_blacklist.json5"
+file = "config/yosbr/config/waila/extra/energy_blacklist.json5"
 hash = "e8243ffac9e64e2b025195ebfc4b1acafb98e5e89c0167e673470d65d4c31810"
 
 [[files]]
-file = "config/waila/extra/fluid_blacklist.json5"
+file = "config/yosbr/config/waila/extra/fluid_blacklist.json5"
 hash = "278e964061848df94ac89d7610987afe3d008f1ca5fe6119410dc2e07a2aca10"
 
 [[files]]
-file = "config/waila/extra/item_blacklist.json5"
+file = "config/yosbr/config/waila/extra/item_blacklist.json5"
 hash = "9ef0b7479c81e1a941eaa44fcdc571bdf9cb3ddb3d234a64f3dff0a8ccbda41e"
 
 [[files]]
-file = "config/waila/extra/progress_blacklist.json5"
+file = "config/yosbr/config/waila/extra/progress_blacklist.json5"
 hash = "b8f09c52b1a975dc1f0ba65c7f4b6757dfc1bc784b87e0530046adaacbadcec4"
 
 [[files]]
-file = "config/waila/plugin_toggle.json5"
+file = "config/yosbr/config/waila/plugin_toggle.json5"
 hash = "7f885fee367bb2d8cf2669e295ec057186e5a4d458a43806b960397c051b0eee"
 
 [[files]]
-file = "config/waila/waila.json5"
+file = "config/yosbr/config/waila/waila.json5"
 hash = "5a70e0ca9506283610b2883050654ca892554a26ffd7f101f6c54dc4d8c1aff1"
 
 [[files]]
-file = "config/waila/waila_plugins.json5"
+file = "config/yosbr/config/waila/waila_plugins.json5"
 hash = "a4a3576cd51c9bb5ed23d0bac81a2309d65ed9c854fa2891a169e55bf1feb53a"
 
 [[files]]
-file = "config/waterframes-client.toml"
+file = "config/yosbr/config/waterframes-client.toml"
 hash = "afbd680590a9434fd2970ecdf848b1a5ea0e6d005f969b3ed7115928939333cd"
 
 [[files]]
-file = "config/waterframes-server.toml"
+file = "config/yosbr/config/waterframes-server.toml"
 hash = "848c25f2f3ffe1445ca4be726f6f6a4cc0575fd42da4011c9d6d713223f093ac"
 
 [[files]]
-file = "config/watermedia/custom_vlc_path.txt"
+file = "config/yosbr/config/watermedia/custom_vlc_path.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/waystones-common.toml"
+file = "config/yosbr/config/waystones-common.toml"
 hash = "5be2cae212fcfd689745ad796f96c1d6b72af8aa8a8ecbc6b6f1130e802ea307"
 
 [[files]]
-file = "config/xaero/lib/client.cfg"
+file = "config/yosbr/config/xaero/lib/client.cfg"
 hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
 
 [[files]]
-file = "config/xaero/lib/common.cfg"
+file = "config/yosbr/config/xaero/lib/common.cfg"
 hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
 
 [[files]]
-file = "config/xaero/lib/profiles/default.cfg"
+file = "config/yosbr/config/xaero/lib/profiles/default.cfg"
 hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
 
 [[files]]
-file = "config/xaero/lib/server_profiles/default.cfg"
+file = "config/yosbr/config/xaero/lib/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
-file = "config/xaero/minimap/client.cfg"
+file = "config/yosbr/config/xaero/minimap/client.cfg"
 hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
 
 [[files]]
-file = "config/xaero/minimap/common.cfg"
+file = "config/yosbr/config/xaero/minimap/common.cfg"
 hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
 
 [[files]]
-file = "config/xaero/minimap/default_radar_categories_client.json"
+file = "config/yosbr/config/xaero/minimap/default_radar_categories_client.json"
 hash = "a4c13e76500473fe8d555225022542d0ef89708c3d885e233dca15f91e437774"
 
 [[files]]
-file = "config/xaero/minimap/default_radar_categories_server.json"
+file = "config/yosbr/config/xaero/minimap/default_radar_categories_server.json"
 hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
-file = "config/xaero/minimap/profiles/default.cfg"
+file = "config/yosbr/config/xaero/minimap/profiles/default.cfg"
 hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
 
 [[files]]
-file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+file = "config/yosbr/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
 hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
 
 [[files]]
-file = "config/xaero/minimap/server_profiles/default.cfg"
+file = "config/yosbr/config/xaero/minimap/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
-file = "config/xaero/world-map/client.cfg"
+file = "config/yosbr/config/xaero/world-map/client.cfg"
 hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
 
 [[files]]
-file = "config/xaero/world-map/common.cfg"
+file = "config/yosbr/config/xaero/world-map/common.cfg"
 hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
 
 [[files]]
-file = "config/xaero/world-map/profiles/default.cfg"
+file = "config/yosbr/config/xaero/world-map/profiles/default.cfg"
 hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
 
 [[files]]
-file = "config/xaero/world-map/server_profiles/default.cfg"
+file = "config/yosbr/config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
-file = "config/xaerohud.txt"
+file = "config/yosbr/config/xaerohud.txt"
 hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
 
 [[files]]
-file = "config/xaeropatreon.txt"
+file = "config/yosbr/config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/yacl.json5"
+file = "config/yosbr/config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "config/yosbr/config/youkaisfeasts-server.toml"
+hash = "d345be6a77cb6702cd7b6527e9c731db48750fcd9da454c6367ca56c3fc75b94"
 
 [[files]]
 file = "config/yosbr/options.txt"
 hash = "a66b4cdded4280c8b99241d58fb1c41f1a073daa8969459fbee6ac1f0f221de1"
-
-[[files]]
-file = "config/youkaisfeasts-server.toml"
-hash = "d345be6a77cb6702cd7b6527e9c731db48750fcd9da454c6367ca56c3fc75b94"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
