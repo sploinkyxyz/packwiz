@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>owiecrafthurts</title>
+    <style>
+        h1, p {
+            margin: 1.5em;
+        }
+        h1, p, .list {
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        hr {
+            width: 100px;
+            height: 1px;
+            border: none;
+            background-color: #ccc;
+            color: #ccc;
+        }
+        code {
+            background-color: #f5f5f5;
+            border-radius: 2px;
+            padding: 1px 5px;
+            font-size: 0.85rem;
+        }
+        @media (prefers-color-scheme: dark) {
+            code {
+                background-color: #333333;
+            }
+            body {
+                background-color: black;
+            }
+        }
+        .list > ul {
+            display: inline-block;
+        }
+        :root {
+            color-scheme: light dark;
+        }
+    </style>
+</head>
+<body>
+    <h1>
+        owiecrafthurts
+    </h1>
+    <p>
+        <i>Upload</i> <a href="./owiecrafthurts.mrpack">this .mrpack file</a> as a new instance. Press "Install anyway" when asked.
+    </p>
+    <p>
+        <img src="./img/modrinth1.png" width="480">
+    </p>
+    <p>
+        Go to Settings > Game > Sandboxing, and make sure that <i>one</i> of the following is true:
+        <div class="list">
+            <ul>
+                <li>The "Access network" toggle is on</li>
+                <li>The top "Sandbox instance" toggle is off (not recommended)</li>
+            </ul>
+        </div>
+    </p>
+    <p>
+        <img src="./img/modrinth3.png" width="480">
+    </p>
+    <p>
+        To enable self-updating, go to Settings > Game > Launch hooks, then enter <code>"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://pack.sploinky.xyz/pack.toml</code> into the "Pre-launch" field.
+    </p>
+    <p>
+        <img src="./img/modrinth2.png" width="480">
+    </p>
+</body>
+</html>
+

@@ -1,4 +1,6 @@
 .DS_Store
 mods/*.jar
 mods/*.jar.disabled
+dl/
+index.html
 CNAME
