@@ -1061,11 +1061,6 @@ hash = "78ecaebbae1f422340232a0e9a2de2ad150f2d28d46beeeb711e9cb6ef85e91b"
 metafile = true
 
 [[files]]
-file = "mods/first-person-model.pw.toml"
-hash = "f0b69a90d22b430a4bdc9f5f360c44433e33418a1c6aeb6ca4d5317fbc66c080"
-metafile = true
-
-[[files]]
 file = "mods/flower-patch.pw.toml"
 hash = "4a820c35144b074159f9286026a192f582a1526ff3d65b490b452227455bccb5"
 metafile = true
@@ -1343,6 +1338,11 @@ metafile = true
 [[files]]
 file = "mods/mod-menu-neoforge-edition.pw.toml"
 hash = "607e4b23a8325b17e4537d10741d780059170dcb22ca73323f7509249ec0990a"
+metafile = true
+
+[[files]]
+file = "mods/modefite-item-definition-backport.pw.toml"
+hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
 metafile = true
 
 [[files]]
